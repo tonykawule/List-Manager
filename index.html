@@ -1,0 +1,51 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>List Manager</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- DaisyUI -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css"
+    rel="stylesheet"
+    type="text/css"
+  />
+</head>
+
+<body class="bg-sky-500/50 min-h-screen flex justify-center items-center p-4">
+
+  <div class="bg-sky-500/100 w-full max-w-2xl rounded-2xl p-6 shadow-2xl">
+
+    <h1 class="text-3xl font-bold text-center text-white mb-6">
+      Dynamic List Manager
+    </h1>
+
+    <!-- Input Section -->
+    <div class="flex gap-3 mb-6">
+      <input
+        type="text"
+        id="itemInput"
+        placeholder="Enter item..."
+        class="input input-bordered w-full bg-slate-700 text-white"
+      />
+
+      <button id="addBtn" class="btn btn-primary">
+        Add
+      </button>
+    </div>
+
+    <!-- List -->
+    <ul id="listContainer" class="space-y-3">
+      <!-- Items will appear here -->
+    </ul>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
