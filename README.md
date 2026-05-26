@@ -1,0 +1,1 @@
+This dynamic list manager helps users to track their to dos in an organised way. 
